@@ -1,5 +1,15 @@
 # Changelog
 
+## [v1.6.5](https://github.com/instana/instana-go-client/releases/tag/v1.6.5) - 2026-12-09
+
+### Added
+- **Resource Actions (Enable/Disable)**: Added `ResourceActions(basePath)` to the `InstanaAPI` interface, returning a new `rest.ActionRestResource` that invokes `{basePath}/{id}/{action}` sub-endpoints (supports `PUT`, `POST`, and `PATCH` via `rest.ActionMethod`), with `rest.ActionEnable` and `rest.ActionDisable` constants
+- **Infrastructure Alert Configuration**: Added read-only `Enabled` field to `InfraAlertConfig`
+- **Log Alert Configuration**: Added read-only `Enabled` field to `LogAlertConfig`
+- **SLO Alert Configuration**: Added read-only `Enabled` field to `SloAlertConfig`
+- **Synthetic Alert Configuration**: Added read-only `Enabled` field to `SyntheticAlertConfig`
+
+
 ## [v1.6.4](https://github.com/instana/instana-go-client/releases/tag/v1.6.4) - 2026-10-23
 
 ### Added
